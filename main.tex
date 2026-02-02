@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{csquotes}
+\usepackage{enumitem}
+
+\usepackage[
+  backend=biber,
+  style=numeric,
+  sorting=none,
+  maxnames=99,
+  minnames=99
+]{biblatex}
+
+\addbibresource{PhD-biblatex.bib}
+
+\begin{document}
+
+\section*{Software}
+\begin{enumerate}[label=(\alph*)]
+    \item University of Cologne, TU Delft, TU Freiberg (\texttt{https://github.com/FEDDLib/FEDDLib.git})
+\item TU Dortmund (\texttt{https://github.com/tudo-math-ls3/feat3})
+\item Sandia National Laboratories (\texttt{https://trilinos.github.io})
+\item University of Cologne, TU Delft, TU Freiberg (\texttt{https://shylu-frosch.github.io})
+\end{enumerate}
+
+\nocite{
+  heinleinAdditiveHybridNonlinear2020,
+  heinleinAdaptiveNonlinearDomain2023,
+  heinleinNonlinearTwoLevelSchwarz2024,
+  klawonnNonlinearMonolithicTwoLevel2024,
+  dohrmannDesignSmallCoarse2017,
+  heinleinMonolithicOverlappingSchwarz2019, 
+  heinleinMonolithicBlockOverlapping2025,
+  dohrmannStabilizedFiniteElement2004,
+}
+
+\printbibliography
+
+\end{document}
